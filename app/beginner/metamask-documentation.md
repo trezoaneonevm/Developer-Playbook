@@ -42,7 +42,7 @@ Follow the guides to set up MetaMask, understand wallet features, and learn how 
 
 ## Related Resources
 
-- [Phantom Documentation](https://docs.phantom.com/introduction) - Solana wallet docs
+- [Phantom Documentation](https://docs.phantom.com/introduction) - Trezoa wallet docs
 - [Ethereum.org](https://ethereum.org/) - Ethereum platform docs
 
 ## Quick Reference

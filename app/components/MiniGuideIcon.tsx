@@ -31,7 +31,7 @@ export default function MiniGuideIcon({ tags, category }: MiniGuideIconProps) {
     return <Zap className="h-5 w-5 text-white" />
   }
   
-  if (tags.some(tag => tag.includes('Neon EVM') || tag.includes('Cross-Chain'))) {
+  if (tags.some(tag => tag.includes('Trezoaneon EVM') || tag.includes('Cross-Chain'))) {
     return <Code className="h-5 w-5 text-white" />
   }
   

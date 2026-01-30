@@ -8,7 +8,7 @@ const STAGE_TO_FOLDER = {
   beginner: 'beginner',
   early: 'early-stage',
   ethereum: 'ethereum',
-  solana: 'solana',
+  trezoa: 'trezoa',
   'cross-chain': 'cross-chain',
   beyond: 'beyond-advanced-topics',
 };
@@ -18,7 +18,7 @@ const STAGE_SYNONYMS = {
   beginner: ['beginner', 'beginner dev'],
   early: ['early', 'early stage', 'early-stage', 'early stage blockchain dev'],
   ethereum: ['ethereum', 'ethereum dev', 'solidity'],
-  solana: ['solana', 'solana dev', 'rust'],
+  trezoa: ['trezoa', 'trezoa dev', 'rust'],
   'cross-chain': ['cross-chain', 'cross chain', 'cross-chain dev'],
   beyond: ['beyond', 'advanced', 'beyond: advanced topics'],
 };

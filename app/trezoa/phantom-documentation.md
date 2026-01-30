@@ -1,0 +1,11 @@
+---
+title: "Phantom Documentation"
+description: "Official documentation for Phantom wallet including setup, features, and Trezoa ecosystem integration"
+authors: ["Phantom"]
+tags: ["Trezoa", "Documentation", "Wallet", "Web3"]
+languages: ["JavaScript", "Web3"]
+url: "https://docs.phantom.com/introduction"
+dateAdded: 2024-01-01
+level: "Beginner"
+category: "Documentation"
+---

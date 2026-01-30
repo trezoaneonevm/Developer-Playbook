@@ -1,20 +1,20 @@
 ---
-title: "Developer Demo: Memecoin Launchpad with Raydium Integration via Neon EVM"
-description: "Building a memecoin launchpad with Raydium integration on Neon EVM"
-authors: ["@neon-evm-team"]
-tags: ["Intermediate Dev", "Neon EVM", "DeFi"]
+title: "Developer Demo: Memecoin Launchpad with Raydium Integration via Trezoaneon EVM"
+description: "Building a memecoin launchpad with Raydium integration on Trezoaneon EVM"
+authors: ["@trezoaneon-evm-team"]
+tags: ["Intermediate Dev", "Trezoaneon EVM", "DeFi"]
 languages: ["JavaScript", "Solidity"]
-url: "https://www.neonevm.org/blog/developer-demo--memecoin-launchpad-with-raydium-integration-via-neon-evm"
+url: "https://www.neonevm.org/blog/developer-demo--memecoin-launchpad-with-raydium-integration-via-trezoaneon-evm"
 dateAdded: 2024-01-01
 level: "Intermediate"
-category: "Neon EVM"
+category: "Trezoaneon EVM"
 ---
 
-# Developer Demo: Memecoin Launchpad with Raydium Integration via Neon EVM
+# Developer Demo: Memecoin Launchpad with Raydium Integration via Trezoaneon EVM
 
 ## What This Covers
 
-Building a memecoin launchpad with Raydium integration on Neon EVM, demonstrating practical implementation of DeFi applications with cross-chain functionality.
+Building a memecoin launchpad with Raydium integration on Trezoaneon EVM, demonstrating practical implementation of DeFi applications with cross-chain functionality.
 
 ## Why This Matters
 
@@ -27,7 +27,7 @@ Building a memecoin launchpad with Raydium integration on Neon EVM, demonstratin
 
 - Understanding of memecoin launchpad architecture
 - Knowledge of Raydium integration patterns
-- Skills for building DeFi applications on Neon EVM
+- Skills for building DeFi applications on Trezoaneon EVM
 - Practical experience with token launch mechanisms
 
 ## Before You Start
@@ -43,8 +43,8 @@ Study the project demo to understand the architecture and implementation details
 
 ## Related Resources
 
-- [Building a Neon EVM Plugin for ElizaOS](https://www.neonevm.org/blog/building-a-neon-evm-plugin-for-elizaos--a-developers-tutorial) - Development tutorial
-- [Unveiling Solana Signature SDK](https://www.neonevm.org/blog/unveiling-solana-signature-sdk-enabling-solana-users-to-access-evm-dapps) - SDK guide
+- [Building a Trezoaneon EVM Plugin for ElizaOS](https://www.neonevm.org/blog/building-a-trezoaneon-evm-plugin-for-elizaos--a-developers-tutorial) - Development tutorial
+- [Unveiling Trezoa Signature SDK](https://www.neonevm.org/blog/unveiling-trezoa-signature-sdk-enabling-trezoa-users-to-access-evm-dapps) - SDK guide
 
 ## Quick Reference
 
@@ -52,4 +52,4 @@ Study the project demo to understand the architecture and implementation details
 
 ---
 
-**Note**: This project demo provides practical knowledge for developers building DeFi applications with cross-chain functionality on Neon EVM. 
+**Note**: This project demo provides practical knowledge for developers building DeFi applications with cross-chain functionality on Trezoaneon EVM. 

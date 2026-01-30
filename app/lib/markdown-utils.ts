@@ -65,7 +65,7 @@ export interface CodeExampleCategoryData {
 }
 
 /** Canonical stage names EXACTLY as expected in tags */
-const STAGES = ['Beginner','Early','Ethereum','Solana','Cross-Chain','Beyond'] as const
+const STAGES = ['Beginner','Early','Ethereum','Trezoa','Cross-Chain','Beyond'] as const
 type Stage = typeof STAGES[number]
 
 /** Map canonical stage -> display category */
@@ -73,7 +73,7 @@ const stageToCategory: Record<Stage, string> = {
   Beginner: 'Free Web3 Courses',
   Early: 'Blockchain Fundamentals',
   Ethereum: 'Smart Contract Development',
-  Solana: 'Programming Languages for Web3',
+  Trezoa: 'Programming Languages for Web3',
   'Cross-Chain': 'Advanced Web3 Topics',
   Beyond: 'Advanced Web3 Topics',
 }
@@ -92,7 +92,7 @@ const miniGuideStageToCategory: Record<Stage, string> = {
   Beginner: 'Blockchain Fundamentals',
   Early: 'Blockchain Fundamentals',
   Ethereum: 'Smart Contract Concepts',
-  Solana: 'Blockchain Fundamentals',
+  Trezoa: 'Blockchain Fundamentals',
   'Cross-Chain': 'Cross-Chain Development',
   Beyond: 'DeFi Concepts',
 }
@@ -110,7 +110,7 @@ const codeExampleStageToCategory: Record<Stage, string> = {
   Beginner: 'Development Tools & Templates',
   Early: 'Development Tools & Templates',
   Ethereum: 'Smart Contract Templates',
-  Solana: 'Development Tools & Templates',
+  Trezoa: 'Development Tools & Templates',
   'Cross-Chain': 'Cross-Chain Development',
   Beyond: 'DeFi Protocols',
 }
@@ -132,7 +132,7 @@ function resolveStageTag(tags: string[] = []): Stage | null {
   if (has(['Beginner','Beginner Dev'])) return 'Beginner'
   if (has(['Early','Early Stage','Early Stage Blockchain Dev'])) return 'Early'
   if (has(['Ethereum','Ethereum Dev','Solidity'])) return 'Ethereum'
-  if (has(['Solana','Solana Dev','Rust'])) return 'Solana'
+  if (has(['Trezoa','Trezoa Dev','Rust'])) return 'Trezoa'
   if (has(['Cross-Chain','Cross Chain','Cross-Chain Dev'])) return 'Cross-Chain'
   if (has(['Beyond','Advanced','Beyond: Advanced Topics'])) return 'Beyond'
   return null

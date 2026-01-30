@@ -4,7 +4,7 @@ slug: "how-to-publish"
 description: "Use this template when submitting your article on GitHub"
 authors: ["@Jules_Gallen"]          # show the first author on the cards
 category: "Community"                # use "Community" category to publish your own article
-tags: ["community", "neon", "evm"]   # use "Community" tag to publish your own article
+tags: ["community", "trezoaneon", "evm"]   # use "Community" tag to publish your own article
 level: "Beginner"                   # Beginner | Intermediate | Advanced
 dateAdded: "2025-10-27"             # ISO date or YYYY-MM-DD
 cover: "/articles/how-to-publish/cover.png"  # optional, put file in /public/articles/<slug>/

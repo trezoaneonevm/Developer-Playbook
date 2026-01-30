@@ -61,11 +61,11 @@ const inferType = (tags: string[] = []): string => {
 
 const iconForCategory = (category: string): Item['icon'] => {
   switch (category) {
-    case 'Neon EVM':
+    case 'Trezoaneon EVM':
       return 'Globe'
     case 'Ethereum':
       return 'Code'
-    case 'Solana':
+    case 'Trezoa':
       return 'Target'
     case 'Cross-Chain':
       return 'Globe'
@@ -171,8 +171,8 @@ function buildSections(items: Item[]): Section[] {
       items: [],
     },
     {
-      title: 'Neon EVM & Cross-Chain Development',
-      description: 'Articles focused on Neon EVM development and cross-chain interoperability.',
+      title: 'Trezoaneon EVM & Cross-Chain Development',
+      description: 'Articles focused on Trezoaneon EVM development and cross-chain interoperability.',
       items: [],
     },
     {
@@ -205,7 +205,7 @@ function buildSections(items: Item[]): Section[] {
     }
 
     // Existing buckets
-    if (c === 'neon evm' || c === 'cross-chain' || t.includes('cross-chain') || t.includes('neon') || t.includes('evm')) {
+    if (c === 'trezoaneon evm' || c === 'cross-chain' || t.includes('cross-chain') || t.includes('trezoaneon') || t.includes('evm')) {
       pushTo(1, it); continue
     }
     if (c === 'ethereum' || c === 'general' || t.includes('fundamentals') || type.includes('deep dive')) {

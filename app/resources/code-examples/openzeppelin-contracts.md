@@ -24,7 +24,7 @@ OpenZeppelin is a library for secure smart contract development. It provides imp
 
 ```solidity
 // ERC20 Token
-import "@openzeppelin/contracts/token/ERC20/ERC20.sol";
+import "@openzeppelin/contracts/token/ERC20/ERC20.trz";
 
 contract MyToken is ERC20 {
     constructor() ERC20("MyToken", "MTK") {
@@ -36,7 +36,7 @@ contract MyToken is ERC20 {
 ### 2. Access Control
 
 ```solidity
-import "@openzeppelin/contracts/access/Ownable.sol";
+import "@openzeppelin/contracts/access/Ownable.trz";
 
 contract MyContract is Ownable {
     function adminFunction() public onlyOwner {
@@ -48,8 +48,8 @@ contract MyContract is Ownable {
 ### 3. Security Features
 
 ```solidity
-import "@openzeppelin/contracts/security/ReentrancyGuard.sol";
-import "@openzeppelin/contracts/security/Pausable.sol";
+import "@openzeppelin/contracts/security/ReentrancyGuard.trz";
+import "@openzeppelin/contracts/security/Pausable.trz";
 
 contract SecureContract is ReentrancyGuard, Pausable {
     function withdraw() public nonReentrant whenNotPaused {
@@ -69,8 +69,8 @@ npm install @openzeppelin/contracts
 ### ERC721 NFT Contract
 
 ```solidity
-import "@openzeppelin/contracts/token/ERC721/ERC721.sol";
-import "@openzeppelin/contracts/access/Ownable.sol";
+import "@openzeppelin/contracts/token/ERC721/ERC721.trz";
+import "@openzeppelin/contracts/access/Ownable.trz";
 
 contract MyNFT is ERC721, Ownable {
     uint256 public tokenCounter;
@@ -87,7 +87,7 @@ contract MyNFT is ERC721, Ownable {
 ### ERC1155 Multi-Token
 
 ```solidity
-import "@openzeppelin/contracts/token/ERC1155/ERC1155.sol";
+import "@openzeppelin/contracts/token/ERC1155/ERC1155.trz";
 
 contract MyMultiToken is ERC1155 {
     constructor() ERC1155("https://api.example.com/tokens/{id}.json") {}
@@ -101,8 +101,8 @@ contract MyMultiToken is ERC1155 {
 ### Crowdsale Contract
 
 ```solidity
-import "@openzeppelin/contracts/crowdsale/Crowdsale.sol";
-import "@openzeppelin/contracts/crowdsale/emission/AllowanceCrowdsale.sol";
+import "@openzeppelin/contracts/crowdsale/Crowdsale.trz";
+import "@openzeppelin/contracts/crowdsale/emission/AllowanceCrowdsale.trz";
 
 contract MyCrowdsale is Crowdsale, AllowanceCrowdsale {
     constructor(

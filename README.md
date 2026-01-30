@@ -2,7 +2,7 @@
 
 Developer's Playbook is an open-source, community-driven knowledge hub tailored specifically for blockchain developers. 
 
-It provides articles and curated resources, structured and organized by learning journeys for mastering blockchain topics, with a strong focus on Neon EVM, Ethereum, and Solana.
+It provides articles and curated resources, structured and organized by learning journeys for mastering blockchain topics, with a strong focus on Trezoaneon EVM, Ethereum, and Trezoa.
 
 ## Contributing
 
@@ -37,7 +37,7 @@ slug: "how-to-publish"
 description: "Use this template when submitting your article on GitHub"
 authors: ["@Jules_Gallen"]          # show the first author on the cards
 category: "Community"                # use "Community" category to publish your own article
-tags: ["community", "neon", "beginner"]   # use "Community" tag to publish your own article
+tags: ["community", "trezoaneon", "beginner"]   # use "Community" tag to publish your own article
 level: "Beginner"                   # Beginner | Intermediate | Advanced
 dateAdded: "2025-10-27"             # ISO date or YYYY-MM-DD
 cover: "/articles/how-to-publish/cover.png"  # optional, put file in /public/articles/<slug>/
@@ -50,8 +50,8 @@ readTime: ""                        # optional; auto-calculated if empty
 - **Beginner**: Basic programming concepts, blockchain foundations, wallets and security
 - **Early**: Smart contracts, tooling, tokens, frontend integration
 - **Ethereum**: Advanced Solidity, DeFi, oracles, data indexing
-- **Solana**: Program logic, account management, performance optimization
-- **Cross-Chain**: Neon EVM, cross-chain DEX, bridge development
+- **Trezoa**: Program logic, account management, performance optimization
+- **Cross-Chain**: Trezoaneon EVM, cross-chain DEX, bridge development
 - **Beyond**: Advanced protocol design, infrastructure, product development
 
 # Powered by

@@ -1,7 +1,7 @@
 ---
 title: "Hardhat Keystore: Secure Private Key Management for Developers"
 description: "A comprehensive guide to secure private key management using Hardhat keystore"
-authors: ["@neon-evm-team"]
+authors: ["@trezoaneon-evm-team"]
 tags: ["Ethereum", "Security", "Hardhat"]
 languages: ["JavaScript", "Solidity"]
 url: "https://www.neonevm.org/blog/hardhat-keystore-secure-private-key-management-for-developers"

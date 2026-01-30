@@ -1,8 +1,8 @@
 ---
 title: "Phantom Documentation"
-description: "Official documentation for Phantom wallet including setup, features, and Solana ecosystem integration"
+description: "Official documentation for Phantom wallet including setup, features, and Trezoa ecosystem integration"
 authors: ["Phantom"]
-tags: ["Beginner", "Documentation", "Wallet", "Solana", "Web3"]
+tags: ["Beginner", "Documentation", "Wallet", "Trezoa", "Web3"]
 languages: ["JavaScript", "Web3"]
 url: "https://docs.phantom.com/introduction"
 dateAdded: 2024-01-01
@@ -14,36 +14,36 @@ category: "Blockchain Resources"
 
 ## What This Covers
 
-Official documentation for Phantom wallet including setup, features, and Solana ecosystem integration. Learn how to use the most popular Solana wallet and integrate it with Solana dApps.
+Official documentation for Phantom wallet including setup, features, and Trezoa ecosystem integration. Learn how to use the most popular Trezoa wallet and integrate it with Trezoa dApps.
 
 ## Why This Matters
 
-- Most popular Solana wallet
-- Essential for Solana development
-- Required for Solana dApp interaction
-- Industry standard for Solana wallet integration
+- Most popular Trezoa wallet
+- Essential for Trezoa development
+- Required for Trezoa dApp interaction
+- Industry standard for Trezoa wallet integration
 
 ## What You'll Walk Away With
 
 - Understanding of Phantom features
-- Skills to integrate wallet with Solana dApps
-- Knowledge of Solana wallet concepts
-- Ability to develop Solana wallet-connected applications
+- Skills to integrate wallet with Trezoa dApps
+- Knowledge of Trezoa wallet concepts
+- Ability to develop Trezoa wallet-connected applications
 
 ## Before You Start
 
 - Basic understanding of blockchain
-- Interest in Solana development
+- Interest in Trezoa development
 - No prior wallet experience required
 
 ## How to Use This Resource
 
-Follow the guides to set up Phantom, understand wallet features, and learn how to integrate it with your Solana applications.
+Follow the guides to set up Phantom, understand wallet features, and learn how to integrate it with your Trezoa applications.
 
 ## Related Resources
 
 - [MetaMask Documentation](https://docs.metamask.io/) - Ethereum wallet docs
-- [Solana Cookbook](https://solanacookbook.com/) - Solana development guide
+- [Trezoa Cookbook](https://solanacookbook.com/) - Trezoa development guide
 
 ## Quick Reference
 
@@ -51,4 +51,4 @@ Follow the guides to set up Phantom, understand wallet features, and learn how t
 
 ---
 
-**Note**: Phantom is the gateway to the Solana ecosystem and essential for Solana Web3 development. 
+**Note**: Phantom is the gateway to the Trezoa ecosystem and essential for Trezoa Web3 development. 

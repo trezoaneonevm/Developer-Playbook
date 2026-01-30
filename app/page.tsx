@@ -197,8 +197,8 @@ export default function HomePage() {
                   </Link>
                 </li>
                 <li>
-                  <Link href="/solana" className="hover:text-[#73FDEA] transition-colors duration-300">
-                    Solana Dev
+                  <Link href="/trezoa" className="hover:text-[#73FDEA] transition-colors duration-300">
+                    Trezoa Dev
                   </Link>
                 </li>
               </ul>
@@ -245,7 +245,7 @@ export default function HomePage() {
           </div>
           <div className="mt-8 pt-8 border-t border-white/10 text-center">
             <p className="text-white/60">
-              © 2025 Neon EVM Developer&apos;s Playbook. Built with ❤️ by Neon EVM and the blockchain developer
+              © 2025 Trezoaneon EVM Developer&apos;s Playbook. Built with ❤️ by Trezoaneon EVM and the blockchain developer
               community.
             </p>
           </div>

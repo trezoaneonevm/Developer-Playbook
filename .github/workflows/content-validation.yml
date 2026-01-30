@@ -12,7 +12,7 @@ on:
       - 'app/beginner/**'
       - 'app/early-stage/**'
       - 'app/ethereum/**'
-      - 'app/solana/**'
+      - 'app/trezoa/**'
       - 'app/cross-chain/**'
       - 'app/devops/**'
       - 'app/best-practices/**'
@@ -31,7 +31,7 @@ on:
       - 'app/beginner/**'
       - 'app/early-stage/**'
       - 'app/ethereum/**'
-      - 'app/solana/**'
+      - 'app/trezoa/**'
       - 'app/cross-chain/**'
       - 'app/devops/**'
       - 'app/best-practices/**'
@@ -57,7 +57,7 @@ jobs:
     - name: Validate markdown files
       run: |
         # Check for required YAML frontmatter
-        for file in app/courses-tutorials/**/*.md app/mini-guides/**/*.md app/code-examples/**/*.md app/visual-explainers/**/*.md app/original-articles/**/*.md app/curated-links/**/*.md app/beginner/**/*.md app/early-stage/**/*.md app/ethereum/**/*.md app/solana/**/*.md app/cross-chain/**/*.md app/devops/**/*.md app/best-practices/**/*.md app/development/**/*.md app/beyond-advanced-topics/**/*.md; do
+        for file in app/courses-tutorials/**/*.md app/mini-guides/**/*.md app/code-examples/**/*.md app/visual-explainers/**/*.md app/original-articles/**/*.md app/curated-links/**/*.md app/beginner/**/*.md app/early-stage/**/*.md app/ethereum/**/*.md app/trezoa/**/*.md app/cross-chain/**/*.md app/devops/**/*.md app/best-practices/**/*.md app/development/**/*.md app/beyond-advanced-topics/**/*.md; do
           if [ -f "$file" ]; then
             echo "Validating $file"
             
@@ -89,9 +89,9 @@ jobs:
             fi
             
             # Check for required learning journey stage tag
-            if ! grep -q "Beginner Dev\|Early Stage Blockchain Dev\|Ethereum Dev\|Solana Dev\|Cross-Chain Dev\|Beyond: Advanced Topics" "$file"; then
+            if ! grep -q "Beginner Dev\|Early Stage Blockchain Dev\|Ethereum Dev\|Trezoa Dev\|Cross-Chain Dev\|Beyond: Advanced Topics" "$file"; then
               echo "❌ Error: $file missing required learning journey stage tag"
-              echo "Must include one of: Beginner Dev, Early Stage Blockchain Dev, Ethereum Dev, Solana Dev, Cross-Chain Dev, Beyond: Advanced Topics"
+              echo "Must include one of: Beginner Dev, Early Stage Blockchain Dev, Ethereum Dev, Trezoa Dev, Cross-Chain Dev, Beyond: Advanced Topics"
               exit 1
             fi
             
@@ -122,12 +122,12 @@ jobs:
     - name: Check markdown syntax
       run: |
         npm install -g markdownlint-cli
-        markdownlint app/courses-tutorials/**/*.md app/mini-guides/**/*.md app/code-examples/**/*.md app/visual-explainers/**/*.md app/original-articles/**/*.md app/curated-links/**/*.md app/beginner/**/*.md app/early-stage/**/*.md app/ethereum/**/*.md app/solana/**/*.md app/cross-chain/**/*.md app/devops/**/*.md app/best-practices/**/*.md app/development/**/*.md app/beyond-advanced-topics/**/*.md --ignore node_modules
+        markdownlint app/courses-tutorials/**/*.md app/mini-guides/**/*.md app/code-examples/**/*.md app/visual-explainers/**/*.md app/original-articles/**/*.md app/curated-links/**/*.md app/beginner/**/*.md app/early-stage/**/*.md app/ethereum/**/*.md app/trezoa/**/*.md app/cross-chain/**/*.md app/devops/**/*.md app/best-practices/**/*.md app/development/**/*.md app/beyond-advanced-topics/**/*.md --ignore node_modules
         
     - name: Validate URLs
       run: |
         # Simple URL validation (basic check)
-        for file in app/courses-tutorials/**/*.md app/mini-guides/**/*.md app/code-examples/**/*.md app/visual-explainers/**/*.md app/original-articles/**/*.md app/curated-links/**/*.md app/beginner/**/*.md app/early-stage/**/*.md app/ethereum/**/*.md app/solana/**/*.md app/cross-chain/**/*.md app/devops/**/*.md app/best-practices/**/*.md app/development/**/*.md app/beyond-advanced-topics/**/*.md; do
+        for file in app/courses-tutorials/**/*.md app/mini-guides/**/*.md app/code-examples/**/*.md app/visual-explainers/**/*.md app/original-articles/**/*.md app/curated-links/**/*.md app/beginner/**/*.md app/early-stage/**/*.md app/ethereum/**/*.md app/trezoa/**/*.md app/cross-chain/**/*.md app/devops/**/*.md app/best-practices/**/*.md app/development/**/*.md app/beyond-advanced-topics/**/*.md; do
           if [ -f "$file" ]; then
             echo "Checking URLs in $file"
             # Extract URLs and check if they're valid format

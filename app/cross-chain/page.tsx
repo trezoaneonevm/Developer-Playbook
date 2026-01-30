@@ -221,8 +221,8 @@ export default async function CrossChainPage() {
           </Link>
           <h1 className="text-xl md:text-2xl font-display font-bold text-white mb-3">Cross-Chain</h1>
           <p className="text-lg text-white/90 max-w-3xl">
-            Combine Ethereum and Solana knowledge to build composable cross-chain dApps using Neon EVM. Learn composability,
-            cross-chain token transfers, and interacting with Solana programs from EVM smart contracts.
+            Combine Ethereum and Trezoa knowledge to build composable cross-chain dApps using Trezoaneon EVM. Learn composability,
+            cross-chain token transfers, and interacting with Trezoa programs from EVM smart contracts.
           </p>
         </div>
 

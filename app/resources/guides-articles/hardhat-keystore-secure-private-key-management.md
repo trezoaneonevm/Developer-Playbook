@@ -1,13 +1,13 @@
 ---
 title: "Hardhat Keystore: Secure Private Key Management for Developers"
 description: "A comprehensive guide to secure private key management using Hardhat keystore"
-authors: ["@neon-evm-team"]
+authors: ["@trezoaneon-evm-team"]
 tags: ["Intermediate Dev", "Security", "Hardhat"]
 languages: ["JavaScript", "Solidity"]
 url: "https://www.neonevm.org/blog/hardhat-keystore-secure-private-key-management-for-developers"
 dateAdded: 2024-01-01
 level: "Intermediate"
-category: "Neon EVM"
+category: "Trezoaneon EVM"
 ---
 
 # Hardhat Keystore: Secure Private Key Management for Developers
@@ -42,7 +42,7 @@ Follow the step-by-step guide to implement secure private key management using H
 
 ## Related Resources
 
-- [How to Use Blockscout for Neon EVM](https://www.neonevm.org/blog/how-to-use-blockscout-for-neon-evm) - Blockchain exploration guide
+- [How to Use Blockscout for Trezoaneon EVM](https://www.neonevm.org/blog/how-to-use-blockscout-for-trezoaneon-evm) - Blockchain exploration guide
 - [DeFi Security: A Comprehensive Guide](https://blog.openzeppelin.com/defi-security/) - Security best practices
 
 ## Quick Reference

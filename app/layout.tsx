@@ -67,7 +67,7 @@ const syne = localFont({
 
 export const metadata: Metadata = {
   title: 'Developer\'s Playbook',
-  description: 'A comprehensive guide for blockchain developers covering Neon EVM, Ethereum, and Solana',
+  description: 'A comprehensive guide for blockchain developers covering Trezoaneon EVM, Ethereum, and Trezoa',
 }
 
 export default function RootLayout({
@@ -84,10 +84,10 @@ export default function RootLayout({
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
               <div className="flex justify-between items-center py-4">
                 <Link href="https://neonevm.org" className="flex items-center">
-                  {/* Neon EVM Logo */}
+                  {/* Trezoaneon EVM Logo */}
                   <Image
                     src={neonLogo}
-                    alt="Neon EVM Logo"
+                    alt="Trezoaneon EVM Logo"
                     width={160}
                     height={60}
                   />

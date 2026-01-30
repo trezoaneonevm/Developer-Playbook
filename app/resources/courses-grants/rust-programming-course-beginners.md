@@ -1,8 +1,8 @@
 ---
 title: "Rust Programming Course for Beginners"
-description: "Learn Rust programming language for Solana development"
+description: "Learn Rust programming language for Trezoa development"
 authors: ["@youtube"]
-tags: ["Early", "Rust", "Solana", "Programming"]
+tags: ["Early", "Rust", "Trezoa", "Programming"]
 languages: ["Rust"]
 url: "https://www.youtube.com/watch?v=MsocPEZBd-M"
 dateAdded: 2024-01-15

@@ -19,10 +19,10 @@ const TOP_NUDGE_CLASS = "-mt-20 md:-mt-28";
 const CARD_W = 240;
 const CARD_H = 128;
 
-/* ---- line anchor tuning (0..1 inside the card) ---- */
+/* ---- line trezoaanchor tuning (0..1 inside the card) ---- */
 const SOURCE_X_RATIO = 0.78; // start nearer the right edge of the source card
 const TARGET_X_RATIO = 0.22; // land nearer the left edge of the target card
-const ANCHOR_Y_RATIO = 0.52; // vertical anchor inside each card
+const ANCHOR_Y_RATIO = 0.52; // vertical trezoaanchor inside each card
 
 /* ================================
    Nodes (extra space Beginner → Early)
@@ -40,8 +40,8 @@ const NODES: NodeDef[] = [
   { id: "beginner", title: "Beginner Dev",         subtitle: "Start coding, grasp core concepts", href: "/beginner",               x:  1, y: 70 },
   { id: "early",    title: "Early Blockchain Dev", subtitle: "Smart contracts, tokens, tooling",  href: "/early-stage",            x: 24, y: 64 },
   { id: "eth",      title: "Ethereum Dev",         subtitle: "Solidity, EVM dApps, DeFi",          href: "/ethereum",               x: 48, y: 30 },
-  { id: "sol",      title: "Solana Dev",           subtitle: "Rust/Anchor, accounts, SPL",         href: "/solana",                 x: 48, y: 82 },
-  { id: "cross",    title: "Cross-Chain Dev",      subtitle: "Neon composability, bridges",        href: "/cross-chain",            x: 71, y: 48 },
+  { id: "trz",      title: "Trezoa Dev",           subtitle: "Rust/Anchor, accounts, TPL",         href: "/trezoa",                 x: 48, y: 82 },
+  { id: "cross",    title: "Cross-Chain Dev",      subtitle: "Trezoaneon composability, bridges",        href: "/cross-chain",            x: 71, y: 48 },
   { id: "beyond",   title: "Beyond",               subtitle: "ZK, infra, GTM & grants",            href: "/beyond-advanced-topics", x: 94, y: 48 },
 ];
 
@@ -49,9 +49,9 @@ const NODES: NodeDef[] = [
 const EDGES: Array<[string, string]> = [
   ["beginner", "early"],
   ["early", "eth"],
-  ["early", "sol"],
+  ["early", "trz"],
   ["eth", "cross"],
-  ["sol", "cross"],
+  ["trz", "cross"],
   ["cross", "beyond"],
 ];
 

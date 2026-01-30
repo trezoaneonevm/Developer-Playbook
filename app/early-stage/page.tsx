@@ -66,7 +66,7 @@ function classify(meta: ResourceMeta): 'tooling' | 'courses' | 'guides' | 'code'
     'install','installation','setup','getting started','quickstart',
     'cli','command line','tool','tools','sdk','framework',
     'hardhat','foundry','anvil','remix','metamask','phantom',
-    'solana cli','anchor','etherscan','solscan','node.js','npm','nvm',
+    'trezoa cli','trezoaanchor','etherscan','solscan','node.js','npm','nvm',
   ]
   const courseSignals = [
     'course','courses','bootcamp','curriculum','syllabus','academy',
