@@ -39,7 +39,7 @@ Building a memecoin launchpad with Raydium integration on Trezoaneon EVM, demons
 
 ## How to Use This Resource
 
-Study the project demo to understand the architecture and implementation details. Follow along with the code examples and adapt the patterns to your own DeFi projects.
+Study the trezoa demo to understand the architecture and implementation details. Follow along with the code examples and adapt the patterns to your own DeFi projects.
 
 ## Related Resources
 
@@ -52,4 +52,4 @@ Study the project demo to understand the architecture and implementation details
 
 ---
 
-**Note**: This project demo provides practical knowledge for developers building DeFi applications with cross-chain functionality on Trezoaneon EVM. 
+**Note**: This trezoa demo provides practical knowledge for developers building DeFi applications with cross-chain functionality on Trezoaneon EVM. 

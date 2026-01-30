@@ -1,6 +1,6 @@
 ---
 title: "nvm (Node Version Manager)"
-description: "Install and switch between Node.js versions per project."
+description: "Install and switch between Node.js versions per trezoa."
 authors: ["@nvm-sh"]
 tags: ["Early", "Node.js", "Development Tools"]
 languages: ["JavaScript", "Shell"]

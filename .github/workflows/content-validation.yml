@@ -139,7 +139,7 @@ jobs:
           fi
         done
         
-    - name: Build project
+    - name: Build trezoa
       run: npm run build
       
     - name: Comment PR

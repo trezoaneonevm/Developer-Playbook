@@ -144,7 +144,7 @@ export default function HomePage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h3 className="text-3xl font-display font-bold text-white mb-4">Ready for extra perks?</h3>
           <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
-              Contributing to this project is also a way to build your GitHub proof-of-work through more commits and get access to the private Discord
+              Contributing to this trezoa is also a way to build your GitHub proof-of-work through more commits and get access to the private Discord
               channel with mentorship, resume reviews, grant advice, and other actionable tactics to help you grow as a
               dev or tech founder.
           </p>

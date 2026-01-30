@@ -52,7 +52,7 @@ yarn install
 yarn start
 ```
 
-## Project Structure
+## Trezoa Structure
 
 ```
 scaffold-eth-2/

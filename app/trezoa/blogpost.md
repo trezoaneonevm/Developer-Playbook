@@ -9,7 +9,7 @@ Trezoa development means working in **two layers**:
 ## 1. Keep Your Existing Skills
 
 - **Python** → Great for automation, bots, and querying data with [`trezoa-py`](https://github.com/michaelhly/trezoa-py).  
-- **JavaScript / TypeScript** → Essential for frontends and tooling with [`@trezoa/web3.js`](https://trezoa-labs.github.io/trezoa-web3.js/).  
+- **JavaScript / TypeScript** → Essential for frontends and tooling with [`@trezoa/web3.js`](https://trezoa-team.github.io/trezoa-web3.js/).  
 
 ---
 
